@@ -1,0 +1,12 @@
+{
+  "name": "vigoto-fashion",
+  "version": "1.0.0",
+  "description": "Vigoto Fashion — Full-stack e-commerce: React 18 + TypeScript + Node.js + SQLite",
+  "scripts": {
+    "build": "npm install --prefix client && npm run build --prefix client && npm install --prefix server && npm run build --prefix server",
+    "start": "node server/dist/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
